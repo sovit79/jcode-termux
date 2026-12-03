@@ -1,0 +1,24 @@
+jcode-termux
+============
+
+This repository packages and rebuilds jcode for Android/Termux.
+
+Upstream project: jcode
+  https://github.com/1jehuang/jcode
+  Copyright (c) 2025 Jeremy Huang
+  Licensed under the MIT License (see LICENSE)
+
+The binary released here is unmodified upstream source compiled for the
+target `aarch64-linux-android` (bionic), from upstream commit c7c2d52,
+with the source patch in patches/0001-android-termux-support.patch:
+
+  1. rustls TLS backend switched from aws_lc_rs to ring
+     (aws-lc-sys cannot be built here without cmake + bindgen + libclang).
+  2. jcode-codemode (embedded QuickJS) disabled on Android, exactly the way
+     upstream already disables it on FreeBSD, because rquickjs-sys ships no
+     Android bindings.
+  3. arboard vendored with a no-op Android backend (arboard 3.6 has no
+     Android support at all).
+
+Nothing else in the agent was changed. The patch is provided under the same
+MIT terms as upstream.
