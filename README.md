@@ -1,3 +1,5 @@
+![jcode for Termux](assets/banner.png)
+
 # jcode for Termux (Android aarch64)
 
 **Unofficial native build of [1jehuang/jcode](https://github.com/1jehuang/jcode) for Termux on Android.**

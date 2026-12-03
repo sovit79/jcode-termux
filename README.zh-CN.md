@@ -1,3 +1,5 @@
+![jcode for Termux](assets/banner.png)
+
 # Termux 版 jcode（Android aarch64）
 
 **[1jehuang/jcode](https://github.com/1jehuang/jcode) 的非官方 Android/Termux 原生构建。**

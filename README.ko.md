@@ -1,3 +1,5 @@
+![jcode for Termux](assets/banner.png)
+
 # Termux용 jcode (Android aarch64)
 
 **[1jehuang/jcode](https://github.com/1jehuang/jcode)의 비공식 Android/Termux 네이티브 빌드입니다.**
