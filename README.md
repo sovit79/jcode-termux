@@ -110,6 +110,11 @@ rm -rf "$PREFIX/lib/jcode"
 rm -rf ~/.jcode ~/.config/jcode   # config, sessions, provider keys
 ```
 
+## Related projects
+
+- [sovit79/jcode-alibaba-token-plan](https://github.com/sovit79/jcode-alibaba-token-plan) — the same token-plan key wired into the jcode coding agent (Windows-verified, five traps documented)
+- Write-up: https://sovit79.github.io/jcode-alibaba-token-plan/
+
 ## Credits and license
 
 jcode is © 2025 Jeremy Huang, MIT licensed — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
