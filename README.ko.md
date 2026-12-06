@@ -104,6 +104,11 @@ rm -rf "$PREFIX/lib/jcode"
 rm -rf ~/.jcode ~/.config/jcode   # 설정·세션·키
 ```
 
+## 관련 프로젝트
+
+- [sovit79/jcode-alibaba-token-plan](https://github.com/sovit79/jcode-alibaba-token-plan) — 같은 token-plan 키를 jcode 코딩 에이전트에 연결 (Windows 검증, 5함정 기록)
+- 배경 글: https://sovit79.github.io/jcode-alibaba-token-plan/
+
 ## 크레딧 및 라이선스
 
 jcode © 2025 Jeremy Huang, MIT — [LICENSE](LICENSE), [NOTICE](NOTICE).
